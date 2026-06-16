@@ -1,0 +1,5 @@
+# Verify versions against official LangChain Deep Agents docs before production use.
+deepagents
+langchain
+langchain-openai
+python-dotenv
